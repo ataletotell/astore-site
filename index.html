@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>astore</title>
+<meta name="description" content="astore: source control for big binary game assets, stored in the team's own Google Drive.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><img src="logo-mark.svg" alt=""><a href="./">astore</a></header>
+<h1>Big files, small store.</h1>
+<p>astore is Storytale's internal tool for versioning the large binary files of our games, such as Blender scenes, exported meshes and reference pictures. Git keeps a small list of each file's name and checksum; the files themselves are split into chunks, deduplicated, compressed and stored in a Google Drive that belongs to the team.</p>
+<p>astore runs on the computers of Storytale's staff and development partners, as a command-line program and a desktop app. It is not a public service and has no sign-up.</p>
+<h2>How it uses Google Drive</h2>
+<p>astore signs in to one Google account owned by the team and reads and writes the files in that account's Drive folder for the project. It does not read other files for any other purpose. See the <a href="privacy.html">privacy policy</a>.</p>
+<footer>Brewed with Aceh Gayo Beans by Storytale · <a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>

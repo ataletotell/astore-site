@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>astore privacy policy</title>
+<meta name="description" content="How astore handles data and Google user data.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><img src="logo-mark.svg" alt=""><a href="./">astore</a></header>
+<h1>Privacy policy</h1>
+<p class="muted">Last updated 8 November 2026</p>
+
+<p>astore is an internal tool made by Storytale for storing and versioning its own game asset files (for example Blender scenes, 3D meshes and reference pictures) in a Google Drive that belongs to Storytale. This policy explains what data astore accesses and what it does with it.</p>
+
+<h2>Who uses astore</h2>
+<p>astore is used only by Storytale staff and its development partners. It is not offered to the public, and it has no accounts of its own.</p>
+
+<h2>What Google data astore accesses</h2>
+<p>astore connects to one Google account owned by the Storytale team, using the Google Drive API with the <code>drive</code> scope. With that access astore:</p>
+<ul>
+<li>lists, reads, uploads, moves and deletes the files that astore itself stores in the project's folder in that Drive (chunk packs, indexes, snapshots and lock files);</li>
+<li>reads file names, sizes and checksums of those files to confirm uploads arrived intact.</li>
+</ul>
+<p>astore does not read, open or change any other files in the Drive, and it does not access Gmail, contacts, calendar or any other Google service.</p>
+
+<h2>Where data goes</h2>
+<ul>
+<li>Files move only between the computers running astore and the team's own Google Drive.</li>
+<li>The sign-in token is stored on each computer in an encrypted configuration file; its passphrase is kept in Windows Credential Manager on that computer.</li>
+<li>astore has no server of its own. It sends no analytics, telemetry, crash reports or usage data to Storytale or anyone else.</li>
+<li>No Google user data is sold, shared with third parties, used for advertising, or used to train AI or machine-learning models.</li>
+</ul>
+
+<h2>Google API Services User Data Policy</h2>
+<p>astore's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Keeping and deleting data</h2>
+<p>Stored files stay in the team's Google Drive until the team removes them. Access can be ended at any time by removing astore from the Google account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and by deleting astore's configuration folder (<code>%APPDATA%\astore</code>) on each computer.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to Storytale at the developer contact email shown on astore's Google sign-in screen.</p>
+
+<footer>Brewed with Aceh Gayo Beans by Storytale · <a href="./">astore</a></footer>
+</main>
+</body>
+</html>
