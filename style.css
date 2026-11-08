@@ -1,6 +1,7 @@
 /* astore site. Colours and type follow the astore brand (astore repo, brand/tokens.json):
    a coffee palette with an espresso dark mode, Fraunces titles, Instrument Sans text,
-   JetBrains Mono code. Fonts come from Google Fonts (see the <link> in each page). */
+   JetBrains Mono code. The fonts are embedded in fonts.css (tools/build-fonts.py), so the pages
+   make no request to any other site. */
 :root {
   --bg: #FAF5EE;        /* milk foam */
   --surface: #F1E6D6;   /* crema */
@@ -13,6 +14,7 @@
   --ill-stroke: #2E2019;
   --ill-fill: #B9773F;
   --ill-soft: #E9DAC4;
+  --ill-crema: #F1E6D6;
   --sans: 'Instrument Sans', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
   --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
   --mono: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace;
@@ -31,6 +33,7 @@
     --ill-stroke: #F1E6D6;
     --ill-fill: #D59A5E;
     --ill-soft: #46342A;
+    --ill-crema: #F1E6D6;
   }
 }
 
