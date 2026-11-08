@@ -1,16 +1,108 @@
-:root{--ink:#1B2230;--turmeric:#E8A317;--deep:#8A5A00;--paper:#F6F7F9;--slate:#5D6675;--mist:#E3E6EB;--bg:#F6F7F9;--fg:#1B2230;--muted:#5D6675;--line:#E3E6EB;--link:#8A5A00;
---font:'Segoe UI Variable Text','Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#14181F;--fg:#F6F7F9;--muted:#A3ABB8;--line:#2A3140;--link:#E8A317}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--font)}
-main{max-width:720px;margin:0 auto;padding:48px 16px 32px}
-header{display:flex;align-items:center;gap:12px;margin-bottom:32px}
-header img{width:40px;height:40px}
-header a{color:inherit;text-decoration:none;font-weight:650;font-size:22px;letter-spacing:-.015em}
-h1{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:0 0 8px}
-h2{font-size:18px;margin:32px 0 8px}
-p,li{color:var(--fg)}
-.muted{color:var(--muted);font-size:14px}
-a{color:var(--link)}
-ul{padding-left:20px}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+/* astore site. Colours and type follow the astore brand (astore repo, brand/tokens.json):
+   a coffee palette with an espresso dark mode, Fraunces titles, Instrument Sans text,
+   JetBrains Mono code. Fonts come from Google Fonts (see the <link> in each page). */
+:root {
+  --bg: #FAF5EE;        /* milk foam */
+  --surface: #F1E6D6;   /* crema */
+  --line: #D9BF9C;      /* latte */
+  --fg: #2E2019;        /* espresso */
+  --fg-2: #4D3526;
+  --muted: #6F4A32;     /* mocha */
+  --accent: #B9773F;    /* caramel */
+  --link: #8A5226;      /* caramel, deep enough for text */
+  --ill-stroke: #2E2019;
+  --ill-fill: #B9773F;
+  --ill-soft: #E9DAC4;
+  --sans: 'Instrument Sans', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, Menlo, monospace;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #2A1D16;
+    --surface: #3A2A20;
+    --line: #5A4334;
+    --fg: #F1E6D6;
+    --fg-2: #E0CEB6;
+    --muted: #BFA286;
+    --accent: #D59A5E;
+    --link: #DDA66C;
+    --ill-stroke: #F1E6D6;
+    --ill-fill: #D59A5E;
+    --ill-soft: #46342A;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 17px/1.65 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 32px; }
+
+header { margin-bottom: 56px; }
+header a { display: inline-block; line-height: 0; border-radius: 6px; }
+header img { height: 40px; width: auto; }
+
+h1 {
+  font: 500 clamp(34px, 7vw, 46px)/1.1 var(--serif);
+  letter-spacing: -0.01em;
+  margin: 0 0 16px;
+}
+h2 {
+  font: 500 23px/1.3 var(--serif);
+  margin: 40px 0 8px;
+}
+p, li { color: var(--fg-2); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+li::marker { color: var(--accent); }
+.muted { color: var(--muted); font-size: 15px; }
+.lead { font-size: 19px; color: var(--fg); }
+
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+
+code {
+  font: 400 0.84em var(--mono);
+  background: var(--surface);
+  padding: 1px 6px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+
+/* Homepage: the title beside a small illustration, then a flat card. */
+.hero { display: flex; align-items: center; gap: 28px; }
+.hero > div { flex: 1; min-width: 0; }
+.hero svg { flex: none; color: var(--ill-stroke); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 4px 24px 12px;
+  margin-top: 40px;
+}
+.card h2 { margin-top: 20px; }
+
+footer {
+  margin-top: 64px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 560px) {
+  main { padding: 28px 16px 24px; }
+  header { margin-bottom: 36px; }
+  header img { height: 34px; }
+  .hero { flex-direction: column-reverse; align-items: flex-start; gap: 12px; }
+  .hero svg { width: 112px; height: auto; }
+  h2 { font-size: 21px; margin-top: 32px; }
+  .card { padding: 2px 18px 10px; }
+}
